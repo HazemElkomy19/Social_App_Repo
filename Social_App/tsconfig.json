@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                // Compile to a modern ECMAScript version
+    "module": "commonjs",               // Use CommonJS modules (standard for Node.js)
+    "rootDir": "./src",                 // Where your TypeScript source code lives
+    "outDir": "./dist",                 // Where the compiled JavaScript will go
+    "esModuleInterop": true,            // Allows for better interoperability between CommonJS and ES modules
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,                     // Enforces strict type-checking rules
+    "skipLibCheck": true                // Skip type checking of declaration files
+  },
+  "include": ["src/**/*"] // Tells TS to only compile files in the 'src' directory
+}
